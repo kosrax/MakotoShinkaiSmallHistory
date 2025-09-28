@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Makoto Shinkai - Master of Cinematic Dreams</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Enhanced typography with Work Sans and Open Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio id="background-music" src="Music/SpotiDownloader.com - Nandemonaiya - movie ver. - RADWIMPS.mp3" loop></audio>
+
+    <div class="music-player">
+    <button id="music-toggle-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+    </button>
+</div>
+
+    <!-- Enhanced navigation with smooth animations -->
+    <nav class="topnav">
+        <div class="nav-container">
+            <a class="active nav-link" href="#home" data-section="home">
+                <span class="nav-text">Makoto Shinkai</span>
+                <span class="nav-underline"></span>
+            </a>
+            <a class="nav-link" href="#your-name-details" data-section="your-name-details">
+                <span class="nav-text">Your Name</span>
+                <span class="nav-underline"></span>
+            </a>
+            <a class="nav-link" href="#weathering-details" data-section="weathering-details">
+                <span class="nav-text">Weathering With You</span>
+                <span class="nav-underline"></span>
+            </a>
+            <a class="nav-link" href="#suzume-details" data-section="suzume-details">
+                <span class="nav-text">Suzume</span>
+                <span class="nav-underline"></span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Enhanced video background with overlay -->
+    <div class="video-container">
+        <video autoplay muted loop id="CompilationVideo">
+            <source src="Videos/Beauty Of Makoto Shinkai.mp4" type="video/mp4">
+            
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Main content with parallax sections -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section active-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Master of</span>
+                    <span class="title-line highlight">Cinematic Dreams</span>
+                </h1>
+                <p class="hero-subtitle">Exploring the ethereal worlds of Makoto Shinkai</p>
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section">
+    <div class="content-container">
+        <div class="section-header">
+            <h2 class="section-title">About Makoto Shinkai / 新海 誠</h2>
+            <div class="title-decoration"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-image-container">
+                <img src="https://features.japantimes.co.jp/wp-content/uploads/2019/07/Martin-Holtkamp_190713_164642_073.jpg" alt="Makoto Shinkai" class="shinkai-portrait">
+            </div>
+            <div class="about-text-container">
+                <p class="intro-text">
+                    Makoto Shinkai is a visionary Japanese filmmaker, animator, and author celebrated for his visually breathtaking films and profoundly emotional storytelling. His signature style, often characterized by hyper-realistic landscapes and ethereal skies, has captivated audiences worldwide.
+                </p>
+                <p>
+                    Born in 1973, Shinkai began his career as a video game artist before transitioning to animation. He gained international acclaim with films like <em class="film-title">Your Name</em>, which became a global phenomenon, and his subsequent masterpieces, <em class="film-title">Weathering With You</em> and <em class="film-title">Suzume</em>. His works frequently explore themes of love, loss, connection, and the beauty found in everyday life, earning him a place among the most influential creators in modern anime.
+                </p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">20+</span>
+                <span class="stat-label">Years of Career</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Major Films</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">$400M+</span>
+                <span class="stat-label">Worldwide Box Office</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Films Section -->
+        <section class="films-section">
+            <div class="content-container">
+                <div class="section-header">
+                    <h2 class="section-title">Recent Movies</h2>
+                    <div class="title-decoration"></div>
+                </div>
+                <div class="films-grid">
+                    <div class="film-card" data-film="your-name">
+                        <div class="film-image">
+                            <img src="Images/YourNamePoster.jpg" alt="Your Name">
+                            <div class="film-overlay">
+                                <h3>Your Name</h3>
+                                <p>A story of fate, time, and connection</p>
+                                <button class="explore-btn">Explore</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="film-card" data-film="weathering">
+                        <div class="film-image">
+                            <img src="Images/WeatheringWithYouPoster.jpg" alt="Weathering With You">
+                            <div class="film-overlay">
+                                <h3>Weathering With You</h3>
+                                <p>Love that can change the weather</p>
+                                <button class="explore-btn">Explore</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="film-card" data-film="suzume">
+                        <div class="film-image">
+                            <img src="Images/SuzumePoster.jpg" alt="Suzume">
+                            <div class="film-overlay">
+                                <h3>Suzume</h3>
+                                <p>A journey to close the doors of disaster</p>
+                                <button class="explore-btn">Explore</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Your Name Detailed Section -->
+        <section id="your-name-details" class="movie-details-section" data-theme="your-name">
+            <div class="content-container">
+                <div class="movie-hero">
+                    <div class="movie-hero-content">
+                        <div class="movie-info">
+                            <h2 class="movie-title">Your Name <span class="japanese-title">君の名は。</span></h2>
+                            <div class="movie-meta">
+                                <span class="year">2016</span>
+                                <span class="runtime">106 minutes</span>
+                                <span class="rating">⭐ 8.2/10</span>
+                            </div>
+                            <div class="genre-tags">
+                                <span class="tag">Romance</span>
+                                <span class="tag">Supernatural</span>
+                                <span class="tag">Drama</span>
+                            </div>
+                        </div>
+                        <div class="movie-poster">
+                            <img src="Images/YourNamePoster.jpg" alt="Your Name Poster">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-content-grid">
+                    <div class="synopsis-section detail-card">
+                        <h3 class="section-subtitle">Synopsis</h3>
+                        <p class="synopsis-text">
+                            In the mystical town of Itomori, high school student Mitsuha Miyamizu dreams of escaping her rural life for the bustling streets of Tokyo. Meanwhile, in Tokyo, Taki Tachibana, a high school boy juggling part-time work and architectural dreams, finds himself mysteriously swapping bodies with Mitsuha. 
+                        </p>
+                        <p class="synopsis-text">
+                            As they navigate each other's lives through these supernatural exchanges, they develop an inexplicable connection that transcends time and space. But when the body-swapping suddenly stops, Taki embarks on a desperate journey to find Mitsuha, uncovering a devastating truth that challenges the very fabric of reality.
+                        </p>
+                    </div>
+
+                    <div class="cast-crew-section">
+                        <div class="cast-section detail-card">
+                            <h3 class="section-subtitle">Voice Cast</h3>
+                            <div class="cast-grid">
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Ryunosuke Kamiki</h4>
+                                        <p>Taki Tachibana</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Mone Kamishiraishi</h4>
+                                        <p>Mitsuha Miyamizu</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Masami Nagasawa</h4>
+                                        <p>Miki Okudera</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Etsuko Ichihara</h4>
+                                        <p>Hitoha Miyamizu</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="themes-section detail-card">
+                            <h3 class="section-subtitle">Movie Gallery</h3>
+                            <div class="movie-gallery" id="your-name-gallery">
+                                <button class="gallery-arrow left" aria-label="Previous">&#8592;</button>
+                                <div class="gallery-image active">
+                                    <img src="Images/BackgroundYourName.jpg" alt="Your Name - Comet Scene">
+                                </div>
+                                <div class="gallery-image">
+                                    <img src="https://pyxis.nymag.com/v1/imgs/37d/875/23ecbc73dc440c7e6616b8fe7567d423f8-05-yourname.rsquare.w400.jpg" alt="Your Name - Body Swap">
+                                </div>
+                                <div class="gallery-image">
+                                    <img src="https://img.mipon.org/wp-content/uploads/2019/01/04033536/Taki_Mitsuha_red_stairs_Tokyo_Yotsuya_Your_Name.jpg" alt="Your Name - Tokyo Scene">
+                                </div>         
+        <button class="gallery-arrow right" aria-label="Next">&#8594;</button>
+    </div>
+</div>
+                    </div>
+                </div>
+
+                <div class="fun-facts-section detail-card">
+                    <h3 class="section-subtitle">Did You Know?</h3>
+                    <div class="facts-grid">
+                        <div class="fact-item">
+                            <span class="fact-number">01</span>
+                            <p>The comet Tiamat is based on real astronomical phenomena and Japanese folklore about celestial disasters.</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">02</span>
+                            <p>Shinkai spent years perfecting the body-swapping scenes, ensuring each character's mannerisms were distinct.</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">03</span>
+                            <p>The film's success led to a surge in tourism to the real-life locations that inspired Itomori.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="weathering-details" class="movie-details-section weathering-theme" data-theme="weathering">
+            <div class="content-container">
+                <div class="movie-hero">
+                    <div class="movie-hero-content">
+                        <div class="movie-info">
+                            <h2 class="movie-title">Weathering With You <span class="japanese-title">天気の子</span></h2>
+                            <div class="movie-meta">
+                                <span class="year">2019</span>
+                                <span class="runtime">112 minutes</span>
+                                <span class="rating">⭐ 7.5/10</span>
+                            </div>
+                            <div class="genre-tags">
+                                <span class="tag">Romance</span>
+                                <span class="tag">Fantasy</span>
+                                <span class="tag">Climate Fiction</span>
+                            </div>
+                        </div>
+                        <div class="movie-poster">
+                            <img src="Images/WeatheringWithYouPoster.jpg" alt="Weathering With You Poster">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-content-grid">
+                    <div class="synopsis-section detail-card">
+                        <h3 class="section-subtitle">Synopsis</h3>
+                        <p class="synopsis-text">
+                            In a Tokyo perpetually drenched by an unprecedented rainy season, runaway teenager Hodaka Morishima struggles to survive on the streets. His life takes a magical turn when he meets Hina Amano, a cheerful girl who possesses the extraordinary ability to clear the sky and bring sunshine with her prayers.
+                        </p>
+                        <p class="synopsis-text">
+                            As Hina's weather-controlling powers bring hope to people desperate for clear skies, Hodaka discovers that her gift comes with a devastating price. Faced with the choice between saving the girl he loves and saving Tokyo from eternal rain, Hodaka must decide what matters most in a world where climate change has become a supernatural force.
+                        </p>
+                    </div>
+
+                    <div class="cast-crew-section">
+                        <div class="cast-section detail-card">
+                            <h3 class="section-subtitle">Voice Cast</h3>
+                            <div class="cast-grid">
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Kotaro Daigo</h4>
+                                        <p>Hodaka Morishima</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Nana Mori</h4>
+                                        <p>Hina Amano</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Tsubasa Honda</h4>
+                                        <p>Natsumi Suga</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Shun Oguri</h4>
+                                        <p>Keisuke Suga</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="themes-section detail-card">
+                            <h3 class="section-subtitle">Movie Gallery</h3>
+                            <div class="movie-gallery" id="weathering-gallery">
+                                <button class="gallery-arrow left" aria-label="Previous">&#8592;</button>
+                                <div class="gallery-image">
+                                    <img src="https://live.staticflickr.com/7847/47558551342_acbedbd982_z.jpg" alt="Rainy Tokyo">
+                                </div>
+                                <div class="gallery-image">
+                                    <img src="https://www.spoon-tamago.com/wp-content/uploads/2019/07/tenki-no-ko-weathering-with-you-food-1.jpg" alt="Breakfast">
+                                </div>
+                                <div class="gallery-image">
+                                    <img src="https://lh5.googleusercontent.com/proxy/nlSGfzPdvGHmGQtOCNq-wSTWhXDkdlHp8JEUyw35G4gyWTvCU88j5YDeu-x8csL5NCT5WLYQByzNXH_ktizkQ--wAUx5gpJEACHpNYR249GzYCzFF2I6snc65A" alt="Sky Clearing">
+                                </div>
+                                <button class="gallery-arrow right" aria-label="Next">&#8594;</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fun-facts-section detail-card">
+                    <h3 class="section-subtitle">Behind the Scenes</h3>
+                    <div class="facts-grid">
+                        <div class="fact-item">
+                            <span class="fact-number">01</span>
+                            <p>Shinkai researched actual weather patterns and climate data to create realistic rain effects throughout Tokyo.</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">02</span>
+                            <p>The film features over 2,000 individually animated raindrops in some scenes, each with unique physics.</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">03</span>
+                            <p>RADWIMPS returned to compose the soundtrack, creating songs that literally sound like weather phenomena.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="suzume-details" class="movie-details-section suzume-theme" data-theme="suzume">
+            <div class="content-container">
+                <div class="movie-hero">
+                    <div class="movie-hero-content">
+                        <div class="movie-info">
+                            <h2 class="movie-title">Suzume <span class="japanese-title">すずめの戸締まり</span></h2>
+                            <div class="movie-meta">
+                                <span class="year">2022</span>
+                                <span class="runtime">122 minutes</span>
+                                <span class="rating">⭐ 8.0/10</span>
+                            </div>
+                            <div class="genre-tags">
+                                <span class="tag">Adventure</span>
+                                <span class="tag">Supernatural</span>
+                                <span class="tag">Coming-of-Age</span>
+                            </div>
+                        </div>
+                        <div class="movie-poster">
+                            <img src="Images/SuzumePoster.jpg" alt="Suzume Poster">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="movie-content-grid">
+                    <div class="synopsis-section detail-card">
+                        <h3 class="section-subtitle">Synopsis</h3>
+                        <p class="synopsis-text">
+                            Seventeen-year-old Suzume's quiet life in a small Kyushu town is turned upside down when she encounters Souta, a young man searching for mysterious doors scattered across Japan. When Suzume opens one of these doors, she inadvertently releases supernatural forces that threaten to bring disaster to the world.
+                        </p>
+                        <p class="synopsis-text">
+                            After Souta is transformed into a three-legged chair by a mischievous cat, Suzume embarks on an epic journey across Japan to close the doors and prevent catastrophic earthquakes. Along the way, she confronts her own traumatic past and discovers the strength to protect the places and people she loves, all while being pursued by the enigmatic Daijin cat.
+                        </p>
+                    </div>
+
+                    <div class="cast-crew-section">
+                        <div class="cast-section detail-card">
+                            <h3 class="section-subtitle">Voice Cast</h3>
+                            <div class="cast-grid">
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Nanoka Hara</h4>
+                                        <p>Suzume Iwato</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Hokuto Matsumura</h4>
+                                        <p>Souta Munakata</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Eri Fukatsu</h4>
+                                        <p>Tamaki Iwato</p>
+                                    </div>
+                                </div>
+                                <div class="cast-member">
+                                    <div class="cast-info">
+                                        <h4>Shota Sometani</h4>
+                                        <p>Minoru Okabe</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="themes-section detail-card">
+                            <h3 class="section-subtitle">Movie Gallery</h3>
+                            <div class="movie-gallery" id="suzume-gallery">
+                                <button class="gallery-arrow left" aria-label="Previous">&#8592;</button>
+                                <div class="gallery-image">
+                                    <img src="https://geekculture.co/wp-content/uploads/2022/07/suzume-no-tojimari-03-1.jpg" alt="Suzume - Mysterious Door">
+                                </div>
+                                <div class="gallery-image">
+                                    <img src="https://a.storyblok.com/f/178900/1526x858/783dc90473/9dd865ac1554632398d403d19c592c411681825066_main.png/m/filters:quality(95)format(webp)" alt="Suzume - Hugging">
+                                </div>
+                                <div class="gallery-image">
+                                    <img src="https://www.rollingstone.com/wp-content/uploads/2023/04/Suzume_3.jpg?w=1024" alt="Suzume - Daijin Cat">
+                                </div>
+                                <button class="gallery-arrow right" aria-label="Next">&#8594;</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fun-facts-section detail-card">
+                    <h3 class="section-subtitle">Production Secrets</h3>
+                    <div class="facts-grid">
+                        <div class="fact-item">
+                            <span class="fact-number">01</span>
+                            <p>The three-legged chair design was inspired by traditional Japanese furniture and earthquake safety measures.</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">02</span>
+                            <p>Shinkai visited over 50 locations across Japan to capture authentic regional landscapes and architecture.</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">03</span>
+                            <p>The film's earthquake themes were carefully handled with input from disaster survivors and experts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    
+        <section class="quote-section">
+            <div class="content-container">
+                <blockquote class="featured-quote">
+                    <p>"I believed things like happiness and misfortune depended on how you saw things."</p>
+                    <cite>— Makoto Shinkai</cite>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <!-- Added JavaScript for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>
